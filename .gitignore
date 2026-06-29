@@ -1,10 +1,17 @@
+# dependencies
 node_modules/
+**/node_modules/
+
+# python
 .venv/
 __pycache__/
 *.pyc
-.env
 
-# build outputs
+# env files
+.env
+.env.*
+
+# builds
 dist/
 build/
 
