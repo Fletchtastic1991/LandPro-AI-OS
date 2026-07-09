@@ -1,10 +1,12 @@
 {
-  "dependencies": {
-    "@mapbox/mapbox-gl-draw": "^1.5.1",
-    "mapbox-gl": "^3.25.0",
-    "react-map-gl": "^8.1.1"
+  "name": "landpro-ai-os",
+  "private": true,
+  "scripts": {
+    "frontend": "cd apps/web && npm run dev",
+    "backend": "python -m uvicorn backend.main:app --reload",
+    "dev": "concurrently -n BACKEND,FRONTEND -c blue,green \"npm run backend\" \"npm run frontend\""
   },
   "devDependencies": {
-    "@types/mapbox-gl": "^3.4.1"
+    "concurrently": "^9.2.3"
   }
 }
